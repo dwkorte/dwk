@@ -1,3 +1,6 @@
+packages:
+  - "."
+
 minimumReleaseAgeExclude:
   - "@astrojs/internal-helpers@0.14.0"
   - "@astrojs/markdown-satteri@0.5.0"
