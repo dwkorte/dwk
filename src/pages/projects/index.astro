@@ -3,11 +3,13 @@ import Layout from "../../components/layout.astro";
 ---
 
 <Layout>
-  <p>Dit is mijn projectpagina baby</p>
-  <a href="/" class="underline">
-    Laten we teruggaan naar de home pagina!
-  </a>
-  <a class="block" href="/projects/music-pit" class="underline">
-    Laten we naar The Music Pit
-  </a>
+  <section class="flex h-screen flex-col items-center justify-center gap-6">
+    <div class="flex flex-col gap-2">
+      <h1 class="text-center text-6xl">Projecten</h1>
+      <p class="text-center">Deze pagina bestaat nog niet</p>
+    </div>
+    <a href="/" class="underline hover:text-mist-600 dark:hover:text-mist-400">
+      ga terug
+    </a>
+  </section>
 </Layout>
