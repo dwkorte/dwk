@@ -1,10 +1,34 @@
 ---
 import Layout from "../components/layout.astro";
+
+const links = [
+  {
+    content: "ikzelf",
+    href: "/about",
+  },
+  {
+    content: "projecten",
+    href: "/projects",
+  },
+  {
+    content: "contact",
+    href: "/contact",
+  },
+];
 ---
 
 <Layout>
-  <section class="grid h-screen content-center">
-	<h1 class="text-6xl text-center">Welkom!</h1>
-	<p class="text-center">Dit is mijn website, work in progress baby</p>
+  <section class="flex h-screen flex-col items-center justify-center gap-6">
+    <div class="flex flex-col gap-2">
+      <h1 class="text-center text-6xl">Welkom!</h1>
+      <p class="text-center">Dit is mijn website, work in progress baby</p>
+    </div>
+    <nav class="flex gap-6">
+      {links.map((link) => (
+        <a class="underline hover:text-mist-600 dark:hover:text-mist-400" href={link.href}>
+          {link.content}
+        </a>
+      ))}
+    </nav>
   </section>
 </Layout>
